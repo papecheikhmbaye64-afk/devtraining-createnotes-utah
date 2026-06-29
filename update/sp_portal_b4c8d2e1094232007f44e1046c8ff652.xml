@@ -2,26 +2,26 @@
     <sp_portal action="INSERT_OR_UPDATE">
         <alternate_portal/>
         <communication_channels/>
-        <css_variables>$brand-primary: #428bca;
-$body-bg: #f0f3f4;
-$state-success-text: #5cb85c;
-$sp-homepage-bg: #fff;
-$sp-navbar-divider-color: #81878e;
-$text-color: #717171;
-$sp-logo-margin-y: .5rem;
-$navbar-inverse-link-hover-color: #ffffff;
-$panel-bg: #fff;
-$brand-success: #5cb85c;
-$navbar-inverse-bg: #000000;
-$brand-warning: #f0ad4e;
-$brand-danger: #d9534f;
-$sp-tagline-color: #717171;
-$navbar-inverse-link-color: #bdc0c4;
-$brand-info: #5bc0de;
-$link-color: #428bca;
-$sp-logo-margin-x: 15px;
-$btn-default-bg: #fff;
-$text-muted: #979797;
+        <css_variables>$brand-primary:#428bca;
+$body-bg:#f0f3f4;
+$state-success-text:#5cb85c;
+$sp-homepage-bg:#fff;
+$sp-navbar-divider-color:#000000;
+$text-color:#717171;
+$sp-logo-margin-y:.5rem;
+$navbar-inverse-link-hover-color:#ffffff;
+$panel-bg:#fff;
+$brand-success:#5cb85c;
+$navbar-inverse-bg:#ffffff;
+$brand-warning:#f0ad4e;
+$brand-danger:#d9534f;
+$sp-tagline-color:#717171;
+$navbar-inverse-link-color:#bdc0c4;
+$brand-info:#5bc0de;
+$link-color:#428bca;
+$sp-logo-margin-x:15px;
+$btn-default-bg:#fff;
+$text-muted:#979797;
 </css_variables>
         <dark_theme/>
         <default>false</default>
@@ -53,14 +53,14 @@ $text-muted: #979797;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2017-04-10 19:07:17</sys_created_on>
         <sys_id>b4c8d2e1094232007f44e1046c8ff652</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_name>CreateNotes</sys_name>
         <sys_package display_value="CreateNotes" source="x_snc_createnotes">df5fd9a5090232007f44e1046c8ff69f</sys_package>
         <sys_policy/>
         <sys_scope display_value="CreateNotes">df5fd9a5090232007f44e1046c8ff69f</sys_scope>
         <sys_update_name>sp_portal_b4c8d2e1094232007f44e1046c8ff652</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-26 10:16:13</sys_updated_on>
+        <sys_updated_on>2026-06-28 19:56:08</sys_updated_on>
         <theme display_value="Stock">79315153cb33310000f8d856634c9c4b</theme>
         <title>CreateNotes</title>
         <ts_index_group/>
